@@ -1,7 +1,7 @@
 import logo from "../assets/images/logo.svg";
 export function Header() {
   return (
-    <header className="flex justify-between items-center p-4 border-red-400 border">
+    <header className="flex justify-between items-center p-4 ">
       {/* Logo container */}
       <div className="">
         <img src={logo} alt="logo" />
